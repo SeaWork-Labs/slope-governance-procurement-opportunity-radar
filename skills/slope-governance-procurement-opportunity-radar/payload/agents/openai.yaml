@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "边坡治理招投标采购机会雷达"
+display_name_en: "Slope Stabilization Procurement Radar"
+short_description: "查询边坡治理领域招投标采购机会"
+description: "查询公路工程建设、改扩建、养护、路基路面、边坡支护与排水、交通安全设施和机电通信等领域招投标采购机会，按工程范围、建设内容、资质、工期、养护期限或交付和金额口径整理。"
+default_prompt: "使用 $slope-governance-procurement-opportunity-radar 查询边坡治理招投标采购机会，并保留边坡治理范围、建设内容、资质、工期、养护期限或交付和金额口径的核验状态。"
+examples_zh:
+  - "查全国近30天边坡治理领域招投标采购项目，先看第1页。"
+  - "查广东边坡加固、挡土墙、排水防护和生态修复采购机会。"
+  - "分析近6个月边坡治理项目中标线索，说明边坡治理范围、采购阶段、资质、工期或交付和金额口径。"
+examples_en:
+  - "Find nationwide slope stabilization and landslide control procurement tenders from the past 30 days, starting with page one."
+  - "Find slope reinforcement, retaining wall, drainage protection, and ecological restoration procurement opportunities in Guangdong."
+  - "Analyze six months of slope stabilization procurement awards by scope, procurement stage, qualifications, schedule or delivery, and amount basis."
+interface:
+  display_name: "边坡治理招投标采购机会雷达"
+  short_description: "查询边坡治理领域招投标采购机会"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $slope-governance-procurement-opportunity-radar 查询边坡治理招投标采购机会。"
